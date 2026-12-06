@@ -1,0 +1,9 @@
+{
+  "name": "zarat-kebab-theme",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Custom WordPress theme for Zarat Kebab Jičín",
+  "scripts": {
+    "build:js": "node scripts/build-js.mjs"
+  }
+}

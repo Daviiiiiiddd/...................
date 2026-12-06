@@ -1,0 +1,2282 @@
+/* ==========================================================================
+   Zarat Kebab Jičín – Push Pin Plakát Styl
+   ========================================================================== */
+
+@font-face {
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url("../fonts/antonio-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url("../fonts/antonio-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Zilla Slab";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/zilla-slab-600-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/zilla-slab-600-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/zilla-slab-700-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/zilla-slab-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/golos-text-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/golos-text-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --bg-poster: #F7EDD8;
+  --bg-poster-deep: #EFE4CC;
+  --bg-highlight: #F4E0B5;
+  --bg-night: #1F151C;
+  --bg-night-soft: #2C1E28;
+  --ink: #15140F;
+  --ink-muted: #463D34;
+  --ink-on-night: #F7EDD8;
+  --ink-on-night-muted: #DDD0B5;
+  --crimson: #BE3628;
+  --crimson-dark: #9B281C;
+  --marigold: #EAA83A;
+  --marigold-deep: #D49121;
+  --teal: #39765B;
+  --rule-hair: rgba(21, 20, 15, 0.24);
+
+  --font-display: "Antonio", "Barlow Condensed", sans-serif;
+  --font-slab: "Zilla Slab", Georgia, serif;
+  --font-body: "Golos Text", system-ui, -apple-system, sans-serif;
+
+  --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+  --container-max: 1340px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-color: var(--crimson) var(--bg-poster-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body.zarat-body {
+  margin: 0;
+  background-color: var(--bg-poster);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  caret-color: var(--crimson);
+}
+
+body.zarat-nav-open {
+  overflow: hidden;
+}
+
+::selection {
+  background-color: var(--crimson);
+  color: var(--bg-poster);
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+.zarat-icon {
+  flex-shrink: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--crimson);
+  outline-offset: 3px;
+}
+
+.zarat-about-section :focus-visible,
+.zarat-footer :focus-visible {
+  outline-color: var(--marigold);
+}
+
+.zarat-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 9999;
+  padding: 10px 18px;
+  background: var(--ink);
+  color: var(--bg-poster);
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid var(--marigold);
+}
+
+.zarat-skip-link:focus {
+  left: 12px;
+}
+
+/* Plakátové vnější orámování celé stránky */
+.zarat-poster-shell {
+  min-height: 100vh;
+  margin: 8px;
+  border: 2px solid var(--ink);
+  background: var(--bg-poster);
+  overflow-x: clip;
+}
+
+.zarat-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(18px, 3vw, 44px);
+}
+
+/* ==========================================================================
+   Hlavička
+   ========================================================================== */
+
+.zarat-header {
+  border-bottom: 2px solid var(--ink);
+  background: var(--bg-poster);
+  position: relative;
+  z-index: 40;
+}
+
+.zarat-header::after {
+  content: "";
+  display: block;
+  height: 1px;
+  background: var(--ink);
+  margin: 2px 6px 3px;
+  opacity: 0.55;
+}
+
+.zarat-header-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 12px clamp(18px, 3vw, 44px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.zarat-brand {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.zarat-brand-text {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.65rem, 2.3vw, 2.2rem);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.zarat-nav-list {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.2vw, 34px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.zarat-nav-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  font-size: 0.98rem;
+  text-decoration: none;
+  color: var(--ink);
+  border-bottom: 2px solid transparent;
+  transition: color 150ms var(--ease-snappy), border-color 150ms var(--ease-snappy);
+}
+
+.zarat-nav-list a:hover,
+.zarat-nav-list a:focus-visible {
+  color: var(--crimson);
+  border-bottom-color: var(--crimson);
+}
+
+.zarat-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.zarat-header-actions-mobile {
+  display: none;
+}
+
+.zarat-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border: 1.5px solid var(--ink);
+  background: var(--bg-poster-deep);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.zarat-status-pill [data-status-label],
+.zarat-status-pill [data-status-detail] {
+  white-space: nowrap;
+}
+
+.zarat-hero-mobile-status {
+  display: none;
+}
+
+.zarat-status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--crimson);
+  flex-shrink: 0;
+}
+
+.zarat-status-pill.is-open .zarat-status-dot {
+  background: var(--teal);
+}
+
+.zarat-phone-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: var(--marigold);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  font-weight: 700;
+  font-size: 0.96rem;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  transition: background-color 150ms var(--ease-snappy), transform 150ms var(--ease-snappy);
+}
+
+.zarat-phone-pill:hover {
+  background: var(--marigold-deep);
+  transform: translateY(-1px);
+}
+
+.zarat-header-mobile-controls {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.zarat-nav-toggle {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  background: var(--bg-poster-deep);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease-snappy), color 150ms var(--ease-snappy);
+}
+
+.zarat-nav-icon-close,
+.zarat-nav-label-close {
+  display: none;
+}
+
+.zarat-nav-toggle[aria-expanded="true"] {
+  background: var(--crimson);
+  color: var(--bg-poster);
+}
+
+.zarat-nav-toggle[aria-expanded="true"] .zarat-nav-icon-open,
+.zarat-nav-toggle[aria-expanded="true"] .zarat-nav-label-open {
+  display: none;
+}
+
+.zarat-nav-toggle[aria-expanded="true"] .zarat-nav-icon-close,
+.zarat-nav-toggle[aria-expanded="true"] .zarat-nav-label-close {
+  display: inline-flex;
+}
+
+/* ==========================================================================
+   Úvodní sekce (Hero + 3 plakátové karty kategorií)
+   ========================================================================== */
+
+.zarat-hero {
+  padding-top: clamp(24px, 3.2vw, 44px);
+  padding-bottom: clamp(32px, 4vw, 52px);
+  border-bottom: 2px solid var(--ink);
+  overflow-x: clip;
+}
+
+.zarat-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: clamp(20px, 3vw, 42px);
+}
+
+.zarat-hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3rem, 6vw, 5.3rem);
+  line-height: 1.12;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.zarat-hero-lead {
+  margin: 18px 0 0;
+  max-width: 44ch;
+  font-size: clamp(1rem, 1.25vw, 1.12rem);
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.zarat-hero-cta-row {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.zarat-btn-primary,
+.zarat-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 11px 24px;
+  font-family: var(--font-slab);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  border: 2px solid var(--ink);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease-snappy), color 150ms var(--ease-snappy), transform 150ms var(--ease-snappy);
+}
+
+.zarat-btn-primary {
+  background: var(--crimson);
+  color: var(--bg-poster);
+  outline: 1px solid rgba(247, 237, 216, 0.65);
+  outline-offset: -5px;
+}
+
+.zarat-btn-primary:hover {
+  background: var(--crimson-dark);
+  transform: translateY(-1px);
+}
+
+.zarat-btn-outline {
+  background: var(--bg-poster);
+  color: var(--ink);
+}
+
+.zarat-btn-outline:hover {
+  background: var(--marigold);
+  transform: translateY(-1px);
+}
+
+.zarat-hero-chips {
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.zarat-hero-chips li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  background: var(--bg-poster);
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.zarat-hero-chips .zarat-icon-star {
+  color: var(--crimson);
+}
+
+/* Pravý vizuální blok s plakátovými stuhami a adresním štítkem */
+.zarat-hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 360px;
+  margin-right: calc(-1 * max(48px, (100vw - var(--container-max)) / 2 + clamp(24px, 4vw, 54px)));
+}
+
+.zarat-hero-artwork {
+  width: 100%;
+}
+
+.zarat-hero-artwork.has-custom-photo {
+  position: relative;
+}
+
+.zarat-hero-photo-frame {
+  position: relative;
+  z-index: 2;
+  width: 68%;
+  border: 2px solid var(--ink);
+  outline: 1px solid var(--ink);
+  outline-offset: 4px;
+  background: var(--bg-poster);
+  padding: 6px;
+}
+
+.zarat-hero-photo-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.zarat-hero-svg {
+  width: 100%;
+  height: auto;
+}
+
+.zarat-street-plaque {
+  position: absolute;
+  right: 8%;
+  top: 50%;
+  transform: translateY(-48%);
+  z-index: 3;
+  width: min(246px, 44%);
+  padding: 16px 14px;
+  background: var(--bg-poster);
+  border: 2px solid var(--ink);
+  outline: 1px solid var(--teal);
+  outline-offset: -6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.zarat-plaque-ornament {
+  color: var(--teal);
+  line-height: 0;
+}
+
+.zarat-plaque-ornament.is-flipped {
+  transform: scaleY(-1);
+}
+
+.zarat-plaque-street {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.45rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+  line-height: 1.05;
+}
+
+.zarat-plaque-entrance {
+  font-family: var(--font-slab);
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--crimson);
+  line-height: 1.2;
+}
+
+.zarat-plaque-hours {
+  margin-top: 2px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+/* Trojice plakátových kategorií pod úvodem */
+.zarat-spotlight-strip {
+  margin-top: clamp(28px, 3.6vw, 44px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.zarat-spotlight-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 98px minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  padding: 26px 22px 22px;
+  background: var(--bg-poster);
+  border: 2px solid var(--ink);
+  outline: 1px solid var(--ink);
+  outline-offset: -6px;
+  text-decoration: none;
+  transition: transform 150ms var(--ease-snappy), background-color 150ms var(--ease-snappy);
+}
+
+.zarat-spotlight-card:hover {
+  transform: translateY(-2px);
+  background: var(--bg-poster-deep);
+}
+
+.zarat-spotlight-crimson {
+  border-color: var(--crimson);
+  outline-color: var(--crimson);
+  color: var(--crimson);
+}
+
+.zarat-spotlight-marigold {
+  border-color: var(--ink);
+  outline-color: var(--marigold-deep);
+  color: var(--crimson);
+}
+
+.zarat-spotlight-teal {
+  border-color: var(--teal);
+  outline-color: var(--teal);
+  color: var(--teal);
+}
+
+.zarat-flourish-tl,
+.zarat-flourish-tr {
+  position: absolute;
+  top: 10px;
+  pointer-events: none;
+}
+
+.zarat-flourish-tl {
+  left: 10px;
+}
+
+.zarat-flourish-tr {
+  right: 10px;
+  transform: scaleX(-1);
+}
+
+.zarat-spotlight-art svg {
+  width: 100%;
+  height: auto;
+}
+
+.zarat-spotlight-body h2 {
+  margin: 0;
+  font-family: var(--font-slab);
+  font-weight: 700;
+  font-size: 1.32rem;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.zarat-spotlight-body p {
+  margin: 6px 0 0;
+  font-size: 0.92rem;
+  line-height: 1.42;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   Sdílené hlavičky sekcí a panely
+   ========================================================================== */
+
+.zarat-section {
+  padding-block: clamp(52px, 6.5vw, 88px);
+  border-bottom: 2px solid var(--ink);
+}
+
+.zarat-section-head {
+  margin-bottom: 28px;
+}
+
+.zarat-section-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
+.zarat-section-sub {
+  margin: 10px 0 0;
+  max-width: 66ch;
+  color: var(--ink-muted);
+  font-size: 1.02rem;
+}
+
+.zarat-poster-panel {
+  position: relative;
+  padding: clamp(32px, 3.8vw, 40px) clamp(22px, 3vw, 34px) clamp(24px, 3vw, 32px);
+  background: var(--bg-poster);
+  border: 2px solid var(--ink);
+  outline: 1px solid var(--ink);
+  outline-offset: -6px;
+}
+
+/* ==========================================================================
+   Sekce Jídelní lístek
+   ========================================================================== */
+
+.zarat-truth-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 16px;
+  margin-bottom: 22px;
+  background: var(--bg-highlight);
+  border: 1.5px solid var(--ink);
+  font-size: 0.92rem;
+}
+
+.zarat-truth-banner p {
+  margin: 0;
+}
+
+.zarat-truth-banner svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--crimson);
+}
+
+.zarat-menu-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.zarat-cat-tabs,
+.zarat-tag-filters,
+.zarat-gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.zarat-tab-btn {
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 2px solid var(--ink);
+  background: var(--bg-poster);
+  color: var(--ink);
+  font-family: var(--font-slab);
+  font-weight: 700;
+  font-size: 0.96rem;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease-snappy), color 150ms var(--ease-snappy);
+}
+
+.zarat-tab-btn:hover {
+  background: var(--marigold);
+}
+
+.zarat-tab-btn.is-active {
+  background: var(--crimson);
+  color: var(--bg-poster);
+}
+
+.zarat-chip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 7px 14px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--bg-poster);
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease-snappy), color 150ms var(--ease-snappy);
+}
+
+.zarat-chip-btn:hover {
+  background: var(--bg-poster-deep);
+}
+
+.zarat-chip-btn.is-active {
+  background: var(--ink);
+  color: var(--bg-poster);
+}
+
+.zarat-menu-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.zarat-menu-group {
+  border: 2px solid var(--ink);
+  background: var(--bg-poster);
+  padding: clamp(18px, 2.5vw, 28px);
+}
+
+.zarat-menu-group-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 8px;
+}
+
+.zarat-menu-group-icon {
+  width: 64px;
+  flex-shrink: 0;
+}
+
+.zarat-menu-group-icon svg {
+  width: 100%;
+  height: auto;
+}
+
+.zarat-menu-group-title {
+  margin: 0;
+  font-family: var(--font-slab);
+  font-weight: 700;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  color: var(--ink);
+}
+
+.zarat-menu-group-sub {
+  margin: 4px 0 0;
+  color: var(--ink-muted);
+  font-size: 0.94rem;
+}
+
+.zarat-dish-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.zarat-dish-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px dashed var(--rule-hair);
+}
+
+.zarat-dish-row.has-thumb {
+  grid-template-columns: 88px minmax(0, 1fr) auto;
+}
+
+.zarat-dish-row:last-child {
+  border-bottom: none;
+  padding-bottom: 4px;
+}
+
+.zarat-dish-row[hidden],
+.zarat-menu-group[hidden],
+.zarat-gallery-card[hidden],
+.zarat-map-schematic[hidden] {
+  display: none;
+}
+
+.zarat-dish-thumb img {
+  width: 88px;
+  height: 66px;
+  object-fit: cover;
+  border: 1.5px solid var(--ink);
+}
+
+.zarat-dish-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.zarat-dish-name {
+  margin: 0;
+  font-family: var(--font-slab);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+
+.zarat-dish-portion {
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  background: var(--bg-poster-deep);
+  border: 1px solid var(--rule-hair);
+}
+
+.zarat-dish-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border: 1px solid var(--ink);
+}
+
+.zarat-dish-flag svg {
+  width: 14px;
+  height: 14px;
+}
+
+.zarat-flag-featured {
+  background: var(--marigold);
+  color: var(--ink);
+}
+
+.zarat-flag-veg {
+  background: var(--teal);
+  color: var(--bg-poster);
+}
+
+.zarat-flag-spicy {
+  background: var(--crimson);
+  color: var(--bg-poster);
+}
+
+.zarat-dish-desc {
+  margin: 6px 0 0;
+  max-width: 68ch;
+  color: var(--ink-muted);
+  font-size: 0.94rem;
+}
+
+.zarat-dish-allergens {
+  margin: 4px 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.zarat-dish-price-col {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.zarat-dish-price {
+  font-family: var(--font-slab);
+  font-weight: 700;
+  font-size: 1.28rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.zarat-verify-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  background: var(--bg-highlight);
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.zarat-menu-empty {
+  padding: 24px;
+  border: 2px dashed var(--ink);
+  text-align: center;
+  font-weight: 600;
+}
+
+.zarat-allergens-legend {
+  margin-top: 24px;
+  border: 1.5px solid var(--ink);
+  background: var(--bg-poster-deep);
+}
+
+.zarat-allergens-legend summary {
+  cursor: pointer;
+  padding: 13px 16px;
+  font-family: var(--font-slab);
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--ink);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.zarat-allergens-legend summary::-webkit-details-marker {
+  display: none;
+}
+
+.zarat-allergens-legend summary::after {
+  content: "+";
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1;
+  color: var(--crimson);
+}
+
+.zarat-allergens-legend[open] summary::after {
+  content: "−";
+}
+
+.zarat-allergens-body {
+  padding: 0 16px 16px;
+  border-top: 1px dashed var(--rule-hair);
+}
+
+.zarat-allergens-intro {
+  margin: 12px 0;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.zarat-allergens-grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 18px;
+  font-size: 0.86rem;
+}
+
+.zarat-allergens-grid li {
+  line-height: 1.35;
+}
+
+.zarat-allergens-grid span {
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   Sekce O nás (tmavý večerní kontrastní pás)
+   ========================================================================== */
+
+.zarat-about-section {
+  background: var(--bg-night);
+  color: var(--ink-on-night);
+  outline: 1px solid rgba(234, 168, 58, 0.35);
+  outline-offset: -6px;
+}
+
+.zarat-about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(24px, 4vw, 52px);
+  align-items: start;
+}
+
+.zarat-about-copy h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--ink-on-night);
+}
+
+.zarat-about-story {
+  margin: 18px 0 0;
+  max-width: 62ch;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--ink-on-night);
+}
+
+.zarat-about-verify-note {
+  margin: 12px 0 0;
+  padding: 8px 12px;
+  border: 1px dashed var(--marigold);
+  color: var(--marigold);
+  font-size: 0.88rem;
+}
+
+.zarat-amenities-list {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.zarat-amenities-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: var(--bg-night-soft);
+  border: 1.5px solid var(--marigold);
+  color: var(--ink-on-night);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.zarat-amenities-list svg {
+  color: var(--marigold);
+}
+
+.zarat-operator-meta {
+  margin: 20px 0 0;
+  font-size: 0.9rem;
+  color: var(--ink-on-night-muted);
+}
+
+.zarat-about-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.zarat-about-photo-frame {
+  margin: 0;
+  padding: 8px;
+  background: var(--bg-poster);
+  border: 2px solid var(--marigold);
+}
+
+.zarat-about-photo-frame img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.zarat-rating-poster {
+  padding: 24px;
+  background: var(--bg-poster);
+  color: var(--ink);
+  border: 2px solid var(--marigold);
+  outline: 1px solid var(--ink);
+  outline-offset: -6px;
+}
+
+.zarat-rating-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.zarat-rating-score {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 3rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--crimson);
+}
+
+.zarat-rating-stars {
+  display: flex;
+  gap: 3px;
+  color: var(--marigold-deep);
+}
+
+.zarat-rating-source {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.zarat-rating-points {
+  margin: 14px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Sekce Fotogalerie & Lightbox
+   ========================================================================== */
+
+.zarat-gallery-filters {
+  margin-bottom: 22px;
+}
+
+.zarat-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.zarat-gallery-card {
+  margin: 0;
+  background: var(--bg-poster);
+  border: 2px solid var(--ink);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.zarat-gallery-trigger {
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.zarat-gallery-trigger img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--ink);
+  transition: transform 220ms var(--ease-snappy);
+}
+
+.zarat-gallery-trigger:hover img {
+  transform: scale(1.02);
+}
+
+.zarat-gallery-sample-box {
+  position: relative;
+  border: 1px solid var(--ink);
+}
+
+.zarat-gallery-placeholder-svg {
+  width: 100%;
+  height: auto;
+}
+
+.zarat-sample-ribbon {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  padding: 5px 8px;
+  background: rgba(21, 20, 15, 0.88);
+  color: var(--bg-poster);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.zarat-gallery-caption {
+  padding: 12px 4px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.zarat-gallery-caption strong {
+  font-family: var(--font-slab);
+  font-size: 1.05rem;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.zarat-gallery-caption span {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.zarat-lightbox {
+  max-width: min(92vw, 960px);
+  width: 100%;
+  padding: 18px;
+  background: var(--bg-poster);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+}
+
+.zarat-lightbox::backdrop {
+  background: rgba(21, 20, 15, 0.82);
+}
+
+.zarat-lightbox-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.zarat-lightbox-close {
+  align-self: flex-end;
+  min-width: 44px;
+  min-height: 44px;
+  background: var(--crimson);
+  color: var(--bg-poster);
+  border: 2px solid var(--ink);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zarat-lightbox-stage {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 10px;
+}
+
+.zarat-lightbox-stage img {
+  max-height: 70vh;
+  margin-inline: auto;
+  object-fit: contain;
+  border: 2px solid var(--ink);
+}
+
+.zarat-lightbox-nav {
+  min-width: 44px;
+  min-height: 44px;
+  background: var(--marigold);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zarat-lightbox-caption {
+  margin: 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Sekce Kudy k nám, Otevírací doba & Mapa
+   ========================================================================== */
+
+.zarat-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.zarat-panel-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.zarat-hours-panel h3,
+.zarat-info-panel h3 {
+  margin: 0 0 14px;
+  font-family: var(--font-slab);
+  font-size: 1.5rem;
+}
+
+.zarat-panel-header h3 {
+  margin: 0;
+}
+
+.zarat-info-panel > h3 {
+  min-height: 35px;
+  display: flex;
+  align-items: center;
+}
+
+.zarat-hours-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.zarat-hours-table tr {
+  border-bottom: 1px solid var(--rule-hair);
+}
+
+.zarat-hours-table tr.is-today {
+  background: var(--bg-highlight);
+  font-weight: 700;
+}
+
+.zarat-hours-table th,
+.zarat-hours-table td {
+  padding: 10px 8px;
+  text-align: left;
+}
+
+.zarat-hours-val {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.zarat-closed-label {
+  color: var(--crimson-dark);
+  font-weight: 700;
+}
+
+.zarat-hours-note {
+  margin: 14px 0 0;
+  padding: 8px 12px;
+  background: var(--bg-poster-deep);
+  border: 1px dashed var(--ink);
+  font-size: 0.88rem;
+}
+
+.zarat-entrance-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--marigold);
+  border: 2px solid var(--ink);
+  margin-bottom: 18px;
+}
+
+.zarat-entrance-callout svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.zarat-entrance-callout strong,
+.zarat-entrance-callout span {
+  display: block;
+}
+
+.zarat-contact-dl {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.zarat-contact-dl > div {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--rule-hair);
+}
+
+.zarat-contact-dl dt {
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.zarat-contact-dl dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.zarat-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.zarat-inline-link {
+  font-weight: 700;
+  color: var(--crimson);
+}
+
+.zarat-muted-note {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+.zarat-nav-buttons {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.zarat-social-box {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1.5px solid var(--ink);
+}
+
+.zarat-social-box h4 {
+  margin: 0 0 10px;
+  font-family: var(--font-slab);
+  font-size: 1.1rem;
+}
+
+.zarat-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.zarat-social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 2px solid var(--ink);
+  background: var(--bg-poster-deep);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.zarat-social-pill:hover {
+  background: var(--ink);
+  color: var(--bg-poster);
+}
+
+.zarat-social-delivery {
+  background: var(--teal);
+  color: var(--bg-poster);
+}
+
+.zarat-delivery-note {
+  margin: 10px 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.zarat-map-card {
+  margin-top: 24px;
+  border: 2px solid var(--ink);
+  background: var(--bg-poster-deep);
+  display: flex;
+  align-items: stretch;
+}
+
+.zarat-map-schematic {
+  width: 100%;
+  padding: clamp(22px, 3.5vw, 36px);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--bg-poster-deep);
+}
+
+.zarat-map-pin-marker {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border: 2px solid var(--ink);
+  background: var(--crimson);
+  color: var(--bg-poster);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zarat-map-pin-marker svg {
+  width: 30px;
+  height: 30px;
+}
+
+.zarat-map-schematic-copy h3 {
+  margin: 0;
+  font-family: var(--font-slab);
+  font-size: 1.35rem;
+}
+
+.zarat-map-schematic-copy p {
+  margin: 8px 0 0;
+  max-width: 64ch;
+  color: var(--ink-muted);
+}
+
+.zarat-map-privacy-note {
+  margin-top: 8px !important;
+  font-size: 0.84rem;
+}
+
+.zarat-map-schematic-actions {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.zarat-osm-frame {
+  width: 100%;
+  min-height: 360px;
+  border: none;
+  display: block;
+}
+
+/* ==========================================================================
+   Patička & Chybová / Vnitřní stránka
+   ========================================================================== */
+
+.zarat-footer {
+  background: var(--bg-night);
+  color: var(--ink-on-night);
+  padding-top: 44px;
+  outline: 1px solid rgba(234, 168, 58, 0.35);
+  outline-offset: -6px;
+}
+
+.zarat-footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 28px;
+  padding-bottom: 36px;
+}
+
+.zarat-footer-wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--marigold);
+}
+
+.zarat-footer-addr {
+  margin: 10px 0 0;
+  color: var(--ink-on-night-muted);
+  line-height: 1.6;
+}
+
+.zarat-footer-heading {
+  margin: 0 0 12px;
+  font-family: var(--font-slab);
+  font-size: 1.15rem;
+  color: var(--ink-on-night);
+}
+
+.zarat-footer-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.zarat-footer-nav a {
+  color: var(--ink-on-night-muted);
+  text-decoration: none;
+}
+
+.zarat-footer-nav a:hover {
+  color: var(--marigold);
+  text-decoration: underline;
+}
+
+.zarat-footer-bottom {
+  border-top: 1px solid rgba(247, 237, 216, 0.22);
+  padding-block: 16px;
+  font-size: 0.88rem;
+  color: var(--ink-on-night-muted);
+}
+
+.zarat-footer-bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.zarat-footer-bottom p {
+  margin: 0;
+}
+
+.zarat-footer-legal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.zarat-footer-privacy-btn {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--marigold);
+  font-weight: 700;
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+  cursor: pointer;
+}
+
+.zarat-footer-privacy-btn:hover {
+  color: var(--ink-on-night);
+}
+
+/* Právní dokumenty, cookie lišta a dialog nastavení soukromí */
+.zarat-legal-container {
+  max-width: 920px;
+}
+
+.zarat-legal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.zarat-legal-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.zarat-legal-switcher .zarat-tab-btn {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.zarat-legal-article h1 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.zarat-legal-lead {
+  font-size: 1.02rem;
+  color: var(--ink-muted);
+  margin: 0 0 22px;
+}
+
+.zarat-legal-article h2 {
+  margin: 24px 0 8px;
+  font-family: var(--font-slab);
+  font-size: 1.25rem;
+}
+
+.zarat-legal-article p {
+  margin: 0 0 12px;
+}
+
+.zarat-legal-list {
+  margin: 8px 0 14px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.zarat-cookie-banner {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  z-index: 90;
+  background: var(--bg-poster);
+  border: 2px solid var(--ink);
+  outline: 1px solid var(--ink);
+  outline-offset: -5px;
+  padding: 14px 18px;
+}
+
+.zarat-cookie-banner[hidden] {
+  display: none;
+}
+
+.zarat-cookie-banner-inner {
+  padding-inline: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.zarat-cookie-banner-text {
+  margin: 0;
+  max-width: 68ch;
+  font-size: 0.9rem;
+}
+
+.zarat-cookie-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.zarat-cookie-btn {
+  min-height: 44px;
+  padding: 8px 16px;
+  font-size: 0.92rem;
+}
+
+.zarat-privacy-dialog {
+  max-width: min(94vw, 620px);
+  width: 100%;
+  padding: 20px;
+  background: var(--bg-poster);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+}
+
+.zarat-privacy-dialog::backdrop {
+  background: rgba(21, 20, 15, 0.8);
+}
+
+.zarat-privacy-dialog-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.zarat-privacy-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.zarat-privacy-dialog-head h2 {
+  margin: 0;
+  font-family: var(--font-slab);
+  font-size: 1.35rem;
+}
+
+.zarat-privacy-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.zarat-privacy-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.zarat-privacy-option {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  background: var(--bg-poster-deep);
+  border: 1.5px solid var(--ink);
+  cursor: pointer;
+}
+
+.zarat-privacy-option p {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.zarat-privacy-option input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  accent-color: var(--crimson);
+}
+
+.zarat-privacy-always {
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--teal-dark);
+}
+
+.zarat-privacy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.zarat-privacy-links {
+  margin: 0;
+  font-size: 0.86rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.zarat-page-main {
+  padding-block: 48px;
+}
+
+.zarat-404-actions {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ==========================================================================
+   Responzivita (Tablety & Mobily)
+   ========================================================================== */
+
+@media (max-width: 1060px) {
+  .zarat-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .zarat-hero-visual {
+    justify-content: center;
+    min-height: 280px;
+    margin-right: 0;
+  }
+
+  .zarat-spotlight-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .zarat-about-grid,
+  .zarat-contact-grid,
+  .zarat-footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .zarat-header-actions-desktop {
+    display: none;
+  }
+
+  .zarat-hero-mobile-status {
+    display: flex;
+    margin-top: 14px;
+  }
+
+  .zarat-hero-mobile-status .zarat-status-pill {
+    flex-wrap: wrap;
+    gap: 4px 6px;
+    padding: 6px 10px;
+    font-size: 0.81rem;
+  }
+
+  .zarat-header-mobile-controls,
+  .zarat-nav-toggle {
+    display: inline-flex;
+  }
+
+  .zarat-phone-pill-compact {
+    padding: 7px 13px;
+    font-size: 0.88rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  body.zarat-nav-open .zarat-header::after {
+    opacity: 0;
+  }
+
+  .zarat-nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    max-height: calc(100dvh - 76px);
+    overflow-y: auto;
+    background: var(--bg-poster);
+    border-top: none;
+    border-bottom: 3px solid var(--ink);
+    padding: 10px clamp(18px, 4vw, 32px) 22px;
+  }
+
+  .zarat-nav.is-open {
+    display: block;
+  }
+
+  .zarat-nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 0;
+  }
+
+  .zarat-nav-list li {
+    width: 100%;
+    border-bottom: 1px dashed var(--rule-hair);
+  }
+
+  .zarat-nav-list li:last-child {
+    border-bottom: none;
+  }
+
+  .zarat-nav-list a {
+    width: 100%;
+    min-height: 48px;
+    padding-block: 8px;
+    font-family: var(--font-slab);
+    font-size: 1.08rem;
+    font-weight: 700;
+    border-bottom: none;
+  }
+
+  .zarat-header-actions-mobile {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 10px;
+    margin-top: 12px;
+    padding-top: 16px;
+    border-top: 1.5px solid var(--ink);
+  }
+
+  .zarat-header-actions-mobile .zarat-status-pill {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 4px 6px;
+    padding: 7px 10px;
+    font-size: 0.81rem;
+  }
+
+  .zarat-header-actions-mobile .zarat-phone-pill {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 760px) {
+  .zarat-menu-controls {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .zarat-cat-tabs,
+  .zarat-tag-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    margin-inline: -4px;
+    padding: 2px 4px 6px;
+  }
+
+  .zarat-cat-tabs::-webkit-scrollbar,
+  .zarat-tag-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .zarat-tab-btn,
+  .zarat-chip-btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    scroll-snap-align: start;
+  }
+
+  .zarat-gallery-filters {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding: 0;
+    margin-inline: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .zarat-poster-shell {
+    margin: 4px;
+    outline: none;
+  }
+
+  .zarat-header-inner {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+
+  .zarat-brand-text {
+    font-size: clamp(1.32rem, 5.5vw, 1.75rem);
+  }
+
+  .zarat-phone-pill-compact,
+  .zarat-nav-toggle {
+    min-height: 40px;
+    padding: 6px 11px;
+    font-size: 0.85rem;
+    gap: 6px;
+  }
+
+  .zarat-container {
+    padding-inline: 14px;
+  }
+
+  .zarat-hero {
+    padding-top: 20px;
+  }
+
+  .zarat-hero-title {
+    font-size: clamp(2.55rem, 11vw, 3.25rem);
+  }
+
+  .zarat-hero-lead {
+    margin-top: 12px;
+  }
+
+  .zarat-hero-cta-row {
+    margin-top: 18px;
+  }
+
+  .zarat-spotlight-card {
+    grid-template-columns: 80px minmax(0, 1fr);
+    padding: 20px 14px 18px;
+    gap: 12px;
+  }
+
+  .zarat-hero-visual {
+    flex-direction: column;
+    gap: 14px;
+    min-height: auto;
+  }
+
+  .zarat-street-plaque {
+    position: static;
+    transform: none;
+    width: 100%;
+  }
+
+  .zarat-truth-banner {
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+
+  .zarat-menu-groups {
+    gap: 20px;
+  }
+
+  .zarat-menu-group {
+    padding: 14px;
+  }
+
+  .zarat-menu-group-header {
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 4px;
+  }
+
+  .zarat-menu-group-icon {
+    width: 44px;
+  }
+
+  .zarat-menu-group-title {
+    font-size: 1.26rem;
+    line-height: 1.15;
+  }
+
+  .zarat-menu-group-sub {
+    font-size: 0.86rem;
+    line-height: 1.35;
+  }
+
+  .zarat-dish-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px 12px;
+    padding: 13px 0;
+  }
+
+  .zarat-dish-row.has-thumb {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .zarat-dish-thumb {
+    grid-column: 1 / -1;
+  }
+
+  .zarat-dish-thumb img {
+    width: 100%;
+    max-width: 220px;
+    height: 132px;
+  }
+
+  .zarat-dish-top {
+    gap: 5px 6px;
+  }
+
+  .zarat-dish-name {
+    font-size: 1.05rem;
+    line-height: 1.25;
+  }
+
+  .zarat-dish-portion {
+    font-size: 0.74rem;
+    padding: 1px 6px;
+  }
+
+  .zarat-dish-flag {
+    font-size: 0.72rem;
+    padding: 1px 6px;
+  }
+
+  .zarat-dish-desc {
+    font-size: 0.88rem;
+    line-height: 1.42;
+    margin-top: 5px;
+  }
+
+  .zarat-dish-allergens {
+    font-size: 0.78rem;
+    margin-top: 4px;
+  }
+
+  .zarat-dish-price-col {
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    width: auto;
+    padding-top: 0;
+    gap: 4px;
+  }
+
+  .zarat-dish-price {
+    font-size: 1.15rem;
+    line-height: 1.2;
+  }
+
+  .zarat-verify-tag {
+    font-size: 0.68rem;
+    line-height: 1.15;
+    padding: 2px 5px;
+    white-space: normal;
+    max-width: 82px;
+    text-align: center;
+  }
+
+  .zarat-map-schematic {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .zarat-lightbox-stage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .zarat-lightbox-media {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+
+  .zarat-lightbox-prev {
+    justify-self: start;
+  }
+
+  .zarat-lightbox-next {
+    justify-self: end;
+  }
+
+  .zarat-allergens-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .zarat-privacy-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 380px) {
+  .zarat-status-sep {
+    display: none;
+  }
+
+  .zarat-status-pill [data-status-detail] {
+    flex-basis: 100%;
+    padding-left: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

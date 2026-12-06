@@ -1,0 +1,16 @@
+/*
+Theme Name: Zarat Kebab
+Theme URI: https://zaratkebab.cz/
+Author: DK
+Description: Vlastní profesionální WordPress šablona pro restauraci Zarat Kebab v Jičíně (Židovská 69, vchod z Palackého ulice). Vizuální styl Push Pin Plakát, přehledná česká administrace jídelního lístku, galerie, otevírací doby, kontaktů a SEO/Schema.org bez závislosti na externích page builderech.
+Version: 1.3.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: zarat-kebab
+Tags: restaurant, food-and-drink, one-column, custom-menu, featured-images, accessibility-ready, translation-ready
+*/
+
+/* Hlavní styly jsou načítány bezpečně přes wp_enqueue_style() z assets/css/main.css */
